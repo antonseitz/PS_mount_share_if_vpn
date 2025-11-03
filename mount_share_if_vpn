@@ -1,0 +1,11 @@
+
+# Loop: Check if NAS avaiable?
+# If yes: continue
+
+# Insert Credentials
+
+# Mount SHare
+
+$cred = Get-Credential -Credential Contoso\ServiceAccount
+New-PSDrive -Name "S" -Root "\\Server01\Scripts" -Persist -PSProvider "FileSystem" -Credential $cred
+Net Use
